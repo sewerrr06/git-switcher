@@ -1,0 +1,10 @@
+.DS_Store
+*.app/
+.build/
+.ruff_cache/
+__pycache__/
+*.pyc
+.env*
+profiles.json
+*.key
+*.pem
